@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111424;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.calcCalculator{
+    background: #191c23;
+    padding: 25px;
+    border-radius: 15px;
+    width: 330px;
+    border: 3px solid #ff0055;
+    box-shadow: 6px 6px 0px #000;
+}
+
