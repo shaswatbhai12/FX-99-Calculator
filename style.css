@@ -15,7 +15,7 @@ body{
     font-family: 'JetBrains Mono', monospace;
 }
 
-.calcCalculator{
+.calcContainer{
     background: #191c23;
     padding: 25px;
     border-radius: 15px;
